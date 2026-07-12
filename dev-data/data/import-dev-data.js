@@ -8,7 +8,7 @@ const Review = require('../../models/reviewModel');
 dotenv.config({ path: './../../config.env' });
 
 const DB =
-    'mongodb+srv://kishore:kishorekarthikeyan123@cluster0.astgz.mongodb.net/natours?retryWrites=true&w=majority&appName=Cluster0';
+    'DB_CREDENTIALS';
 
 mongoose.connect(DB).then(() => {
     console.log('DB is Connected successfully');
